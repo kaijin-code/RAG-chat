@@ -1,0 +1,13 @@
+.env
+chroma_data/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+data/auth.db
+data/*.pdf
+web/node_modules/
+web/dist/
